@@ -1,0 +1,4 @@
+[submodule "respect_dummy_module_1"]
+	path = respect_dummy_module_1
+	url = https://github.com/gerald-neumann/respect_dummy_module_1.git
+	branch = main
